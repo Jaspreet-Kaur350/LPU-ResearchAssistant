@@ -1,0 +1,17 @@
+{
+  "name": "LPU Research Assistant",
+  "short_name": "LPU Research",
+  "description": "Lovely Professional University Research Platform - Literature Search, Citations, Gaps & Notices",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#ea580c",
+  "icons": [
+    {
+      "src": "https://www.lpu.in/images/logo/LPU-logo-dark.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
